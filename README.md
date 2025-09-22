@@ -1,5 +1,10 @@
+
 ## Hi there 👋
 
+I’m Yash, a first-year CS student.  
+🌱 Currently learning Python and Git.  
+💡 Exploring Open Source and Web Development.  
+📫 Reach me at: yashagrawal0727@gmail.com
 <!--
 **yashagrawal0727-debug/yashagrawal0727-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
