@@ -2,7 +2,7 @@
 ## Hi there 👋
 
 I’m Yash, a first-year CS student.  
-🌱 Currently learning Python and Git.  
+Currently learning Python and Git.  
 💡 Exploring Open Source and Web Development.  
 📫 Reach me at: yashagrawal0727@gmail.com
 <!--
